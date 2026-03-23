@@ -7,9 +7,11 @@ body {
 }
 
 h1 {
-    color: #00a800; /* Başlık rengi */
+    color: #075a5a; /* Başlık rengi */
     font-size: 24px; /* Başlık yazı tipi boyutu */
     font-family: Georgia, serif; /* Başlıkta kullanılan yazı tipi ailesi */
+    width: 100px;
+    
 }
 
 img {
